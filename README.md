@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/0012-integer-to-roman) |
 | [0189-rotate-array](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -246,4 +247,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/1757-recyclable-and-low-fat-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/MaheshReddy-06/LeetCode_Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
